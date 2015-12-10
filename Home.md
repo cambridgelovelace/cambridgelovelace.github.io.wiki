@@ -77,7 +77,7 @@ Plotting y=x^3 using the inbuilt plotter
 
 Plotting a sigmoid function:
 
-    N001 0
+        N001 0
 
     . Input variable x:
     N002 -10000000000000000000000000
@@ -88,7 +88,7 @@ Plotting a sigmoid function:
     N005 100000000000000000000000
 
 
-
+    (
     +
     L002
     L005
@@ -118,7 +118,5 @@ Plotting a sigmoid function:
     L006
     L002
     CF?1
-    CB+30
+    )
     D-
-
-
