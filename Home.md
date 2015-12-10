@@ -72,4 +72,4 @@ Plotting y=x^3 using the inbuilt plotter
     .check loop condition
     L004
     L002
-    CB?24
+    CB?31
