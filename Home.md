@@ -27,3 +27,49 @@ To find the absolute value of a number:
     P
 
 (Replace the -77 with any number as the input)
+
+Plotting y=x^3 using the inbuilt plotter
+
+    T1
+    .Iteration variable
+    N000 -10000000000000000000000000
+    .Step
+    N001 100000000000000000000000
+    .Number of steps
+    N002    201
+    .Constants
+    N003    1
+    N004    0
+    .Load x
+    +
+    L000
+    .send x to plotter
+    DX
+    .Calculate x^3
+    x
+    L000
+    L000
+    .scaling
+    >25
+    S005
+    L000
+    L005
+    >25
+    .plot x^3
+    DY
+    .pen down
+    D+
+    .increment x location
+    +
+    L000
+    L001
+    S000
+    .decrease steps remaining
+    -
+    L002
+    L003
+    S002
+    .check loop condition
+    L004
+    L002
+    CB?24
