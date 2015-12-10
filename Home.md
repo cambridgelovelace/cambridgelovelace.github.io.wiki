@@ -40,6 +40,7 @@ Plotting y=x^3 using the inbuilt plotter
     .Constants
     N003    1
     N004    0
+    (?
     .Load x
     +
     L000
@@ -72,7 +73,7 @@ Plotting y=x^3 using the inbuilt plotter
     .check loop condition
     L004
     L002
-    CB?31
+    )
 
 Plotting a sigmoid function:
 
