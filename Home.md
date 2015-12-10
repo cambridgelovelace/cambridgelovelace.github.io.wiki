@@ -73,3 +73,51 @@ Plotting y=x^3 using the inbuilt plotter
     L004
     L002
     CB?31
+
+Plotting a sigmoid function:
+
+    N001 0
+
+    . Input variable x:
+    N002 -10000000000000000000000000
+    N006 +10000000000000000000000000
+    . Scaling parameter c:
+    N004 1000000000000000000000000
+    . Step iteration
+    N005 100000000000000000000000
+
+
+
+    +
+    L002
+    L005
+    S002
+    DX
+    +
+    L001
+    L002
+    S003
+    -
+    L001
+    L003
+    CF?1
+    S003
+    +
+    L004
+    L003
+    S003
+    /
+    L002
+    <25
+    L003
+    S003'
+    DY
+    D+
+    -
+    L006
+    L002
+    CF?1
+    CB+30
+    D-
+
+
