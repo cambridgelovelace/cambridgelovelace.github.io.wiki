@@ -1,3 +1,5 @@
+We started exploring how to program the Analytical Engine using the [simulator](http://www.fourmilab.ch/babbage/cmdline.html)
+
 Example programs:
 
 To divide 7 by 5 and print the remainder:
