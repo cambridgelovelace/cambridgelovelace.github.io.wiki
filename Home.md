@@ -49,7 +49,7 @@ Plotting y=x^3 using the inbuilt plotter
     x
     L000
     L000
-    .scaling
+    .scaling (10^25 is 1 under decimal rep)
     >25
     S005
     L000
